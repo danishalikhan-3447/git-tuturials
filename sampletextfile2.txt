@@ -1,1 +1,1 @@
-this is a sample text  file,text is ok.updating 
+this is a simple text file,text is ok. file updating.some new code changes updtaes
